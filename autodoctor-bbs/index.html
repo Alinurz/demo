@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme-niche="body">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Autodoctor BBS: автосервис, кузовной ремонт, Алматы</title>
+<meta name="description" content="Кузовной ремонт, покраска и ходовая в Медеуском районе, с гарантией и рассрочкой.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>/*
+VOICE: местный мастер, честно и по делу: что делают, сколько стоит, где, как позвонить.
+IDEA: вывеска сервиса у дороги: крупное название, крупный телефон, понятно с телефона за 10 секунд.
+PICTURE: машина и знак ниши (капля масла, колесо) в цвете темы.
+COLOUR and TYPE: тема ниши задаёт фон первого экрана и акцент; Onest 800/400.
+LAYOUT: первый экран на всю ширину, дальше полосы; на мобиле всё в одну колонку и плавающая панель звонка.
+*/
+:root{
+  --brand:#0e4f4a;--brand-ink:#fff;--accent:#ffc21a;--accent-ink:#1a1400;--car:#e9eef0;--soft:light-dark(#e6f2ee,#12221f);
+  --bg:light-dark(#fff,#0f1413);--ink:light-dark(#121816,#e9efed);--mute:light-dark(#55605d,#a2aeab);--line:light-dark(#dfe5e3,#26302e);
+  --wa:#1fa855;color-scheme:light dark
+}
+[data-theme-niche=tire]{--brand:#22262d;--accent:#ff6a1a;--accent-ink:#fff;--car:#3a414c;--soft:light-dark(#f2efeb,#1d1f22)}
+[data-theme-niche=body]{--brand:#7a1424;--accent:#ffd0d6;--accent-ink:#3a0710;--car:#f3e6e8;--soft:light-dark(#fbeef0,#241417)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Onest,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:clip;padding-bottom:84px}
+a{color:inherit}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}
+.wrap{max-width:1140px;margin:0 auto}
+.narrow{max-width:760px}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0 0 .5em;font-weight:800}
+h1{font-size:clamp(36px,7vw,64px);letter-spacing:-.02em}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.01em}
+h3{font-size:19px}
+svg{display:block}
+
+.demo{background:#111;color:#fff;font-size:13px;text-align:center;padding:7px 16px;line-height:1.4}
+
+.hero{background:var(--brand);color:var(--brand-ink);padding-top:clamp(28px,5vw,72px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(16px,4vw,56px);align-items:center}
+.kicker{margin:0 0 10px;font-weight:500;opacity:.85}
+.lead{font-size:clamp(17px,2vw,20px);margin:0 0 18px;max-width:34ch;opacity:.92}
+.status{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.14);font-weight:500;font-size:15px}
+.status[hidden]{display:none}
+.status::before{content:"";width:9px;height:9px;border-radius:50%;background:#ff8a7a}
+.status.open::before{background:#5ee08a;box-shadow:0 0 0 4px rgba(94,224,138,.25)}
+.bigphone{display:inline-block;font-size:clamp(28px,4.4vw,40px);font-weight:800;text-decoration:none;letter-spacing:-.01em;margin:0 0 18px;white-space:nowrap}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 20px;border-radius:14px;font-weight:700;text-decoration:none;font-size:17px;white-space:nowrap}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.btn.call{background:var(--accent);color:var(--accent-ink)}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.route{background:rgba(255,255,255,.14);color:inherit;border:1.5px solid rgba(255,255,255,.4)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.pic{width:100%;height:auto;max-height:340px}
+@media (prefers-reduced-motion:no-preference){.pic{animation:rise .7s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(14px)}}}
+
+.rating{padding-block:22px;border-bottom:1px solid var(--line)}
+.rating-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.rating p{margin:0;color:var(--mute)}
+.score{display:flex;align-items:center;gap:10px}
+.score b{font-size:34px;font-weight:800}
+.stars{--v:5;width:120px;height:22px;background:linear-gradient(90deg,#f5b301 calc(var(--v)/5*100%),var(--line) 0);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 0l3.6 7.3 8 1.2-5.8 5.6 1.4 7.9L12 18.3 4.8 22l1.4-7.9L.4 8.5l8-1.2z'/%3E%3C/svg%3E") 0 0/24px 22px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 0l3.6 7.3 8 1.2-5.8 5.6 1.4 7.9L12 18.3 4.8 22l1.4-7.9L.4 8.5l8-1.2z'/%3E%3C/svg%3E") 0 0/24px 22px repeat-x}
+.rating a{font-weight:700}
+
+.svc{list-style:none;margin:0 0 28px;padding:0;border-top:1px solid var(--line)}
+.svc li{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;padding:14px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.svc b{display:block;font-weight:700}
+.svc span{color:var(--mute);font-size:15px}
+.svc em{font-style:normal;font-weight:800;white-space:nowrap}
+.svc em.ask{font-weight:500;color:var(--mute);font-size:15px}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
+.chips li{padding:6px 12px;border-radius:99px;background:var(--soft);font-size:15px;font-weight:500}
+
+.soft{background:var(--soft)}
+.praise{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.praise article{background:var(--bg);border-radius:18px;padding:22px}
+.praise article::before{content:"✓";display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;margin-bottom:14px}
+.praise p{margin:0;color:var(--mute)}
+
+.quotes{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.quotes li{padding:4px 0 4px 18px;border-left:4px solid var(--accent)}
+.src{color:var(--mute);font-size:15px;margin-top:18px}
+
+.contact{background:var(--soft)}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);align-items:start}
+.addr{font-size:22px;font-weight:700;margin:0 0 16px;line-height:1.3}
+.addr span{font-size:16px;font-weight:400;color:var(--mute)}
+.hours{border-collapse:collapse;margin:0 0 14px}
+.hours th{text-align:left;font-weight:500;padding:4px 24px 4px 0;color:var(--mute)}
+.hours td{font-weight:700;white-space:nowrap}
+.note{color:var(--mute);margin:0 0 18px}
+.contact .btn.route{background:var(--brand);color:#fff;border:0}
+.btn.ghost{border:1.5px solid var(--line);background:var(--bg)}
+.map{position:relative;border-radius:18px;overflow:hidden;min-height:320px;background:repeating-linear-gradient(45deg,var(--bg) 0 14px,var(--soft) 14px 28px)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:1}
+.map-fallback{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--brand);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none}
+
+.cta{background:var(--brand);color:#fff;text-align:center}
+.cta-row{display:grid;justify-items:center}
+.cta .bigphone{margin-bottom:20px}
+.foot{font-size:14px;color:var(--mute);padding-block:28px}
+.foot p{margin:0;max-width:70ch}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:5;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bg);box-shadow:0 -6px 24px rgba(0,0,0,.14)}
+.dock .btn{flex:1}
+
+@media (max-width:760px){
+  .hero-grid,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-pic{order:-1;max-width:300px}
+  .pic{max-height:130px;width:auto}
+  .actions .btn{flex:1 1 140px}
+  .dock{display:flex}
+}
+@media (min-width:761px){body{padding-bottom:0}}
+.phones{font-weight:700;font-size:19px;margin:0 0 16px}.phones a{text-decoration:none}
+</style>
+</head>
+<body>
+<div class="demo" role="note">Демо-концепт, не официальный сайт «Autodoctor BBS». Удалим по первой просьбе.</div>
+
+<header class="hero band">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="kicker">Автосервис, кузовной ремонт · Медеуский район</p>
+      <h1>Autodoctor BBS</h1>
+      <p class="lead">Кузовной ремонт, покраска и ходовая в Медеуском районе, с гарантией и рассрочкой.</p>
+      <p class="status" id="status" hidden></p>
+      <a class="bigphone" href="tel:+77776663766">+7 777 666 3766</a>
+      <div class="actions"><a class="btn call" href="tel:+77776663766"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Позвонить</a><a class="btn wa" href="https://wa.me/77776663766?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Autodoctor%20BBS" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>WhatsApp</a><a class="btn route" href="https://2gis.kz/almaty/directions/points/%7C76.967606%2C43.270887%3B70000001109792778" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Маршрут</a></div>
+    </div>
+    <div class="hero-pic"><svg class="pic" viewBox="0 0 440 260" role="img" aria-label="Иллюстрация">
+  <ellipse cx="200" cy="238" rx="190" ry="14" fill="#000" opacity=".18"/>
+  <g transform="translate(270 30)"><rect width="130" height="170" rx="14" fill="var(--accent)"/><rect x="18" y="20" width="94" height="60" rx="8" fill="#fff" opacity=".85"/><rect x="18" y="96" width="94" height="10" rx="5" fill="#fff" opacity=".6"/><rect x="18" y="116" width="64" height="10" rx="5" fill="#fff" opacity=".6"/></g>
+  <g transform="translate(14 96)">
+    <path d="M80 38L118 2q8-8 20-8h98q14 0 24 8l42 36z" fill="var(--car)"/>
+    <path d="M10 62q0-22 24-26h296q26 4 26 26v18q0 12-12 12H22q-12 0-12-12z" fill="var(--car)"/>
+    <path d="M102 36l28-28h52v28zM192 8h46l36 28h-82z" fill="#fff" opacity=".82"/>
+    <path d="M20 58h330" stroke="#fff" stroke-width="3" opacity=".3"/>
+    <rect x="330" y="44" width="22" height="10" rx="5" fill="var(--accent)"/>
+    <g fill="#1b1d21"><circle cx="86" cy="92" r="32"/><circle cx="282" cy="92" r="32"/></g>
+    <g fill="#c9ced6"><circle cx="86" cy="92" r="14"/><circle cx="282" cy="92" r="14"/></g>
+  </g>
+</svg></div>
+  </div>
+</header>
+
+<section class="rating band">
+  <div class="wrap rating-row">
+    <div class="score"><b>5,0</b><span class="stars" style="--v:5" aria-label="5 из 5"></span></div>
+    <p>78 оценок и 54 отзыва в 2ГИС</p>
+    <a href="https://2gis.kz/almaty/firm/70000001109792778/tab/reviews" rel="noopener">Читать отзывы</a>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>Услуги</h2>
+    <ul class="svc">
+      <li><div><b>Восстановление геометрии кузова</b></div><em class="ask">Цену уточняйте по телефону</em></li><li><div><b>Покраска</b></div><em class="ask">Цену уточняйте по телефону</em></li><li><div><b>Полировка</b><span>В том числе фар</span></div><em class="ask">Цену уточняйте по телефону</em></li><li><div><b>Ремонт вмятин</b></div><em class="ask">Цену уточняйте по телефону</em></li><li><div><b>Сварка</b></div><em class="ask">Цену уточняйте по телефону</em></li><li><div><b>Ремонт ходовой части</b><span>Любой сложности, гарантия и рассрочка</span></div><em class="ask">Цену уточняйте по телефону</em></li>
+    </ul>
+    
+  </div>
+</section>
+
+<section class="band soft">
+  <div class="wrap">
+    <h2>За что хвалят</h2>
+    <div class="praise"><article><h3>Объясняют и советуют</h3><p>Мастера подсказывают, как сделать лучше и не тратить лишнего.</p></article><article><h3>Быстро решают</h3><p>Клиенты пишут, что запчасти находят сами и меняют за пару часов.</p></article><article><h3>Работают на совесть</h3><p>Один клиент пишет, что привёз уже вторую машину.</p></article></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <h2>Что пишут клиенты</h2>
+    <ul class="quotes"><li>Хвалят мастеров: знают дело, всё объясняют.</li><li>Помогли найти запчасти и заменили навесное за 2 часа.</li><li>Сделали полировку фар.</li><li>Принимали машину, привезённую на эвакуаторе.</li><li>Есть одна жалоба на цены.</li></ul>
+    <p class="src">Пересказ отзывов из 2ГИС. <a href="https://2gis.kz/almaty/firm/70000001109792778/tab/reviews" rel="noopener">Все отзывы</a></p>
+  </div>
+</section>
+
+<section class="band contact" id="contacts">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Как нас найти</h2>
+      <p class="addr">ул. Коперника, 84/1<br><span>Медеуский район, Алматы</span></p>
+      <p>2 этажа</p>
+      
+      
+      <p class="note">Открываемся в 08:00. Полный график уточняйте по телефону.</p>
+      <div class="actions"><a class="btn route" href="https://2gis.kz/almaty/directions/points/%7C76.967606%2C43.270887%3B70000001109792778" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Маршрут</a><a class="btn ghost" href="https://instagram.com/auto.service.bbs" rel="noopener">Instagram</a></div>
+    </div>
+    <div class="map"><iframe src="https://www.openstreetmap.org/export/embed.html?bbox=76.961606%2C43.267887%2C76.973606%2C43.273887&amp;layer=mapnik&amp;marker=43.270887%2C76.967606" title="Карта: ул. Коперника, 84/1" loading="lazy"></iframe><a class="map-fallback" href="https://2gis.kz/almaty/directions/points/%7C76.967606%2C43.270887%3B70000001109792778" rel="noopener">Открыть на карте 2ГИС</a></div>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="wrap cta-row">
+    <h2>Записаться или узнать цену</h2>
+    <a class="bigphone" href="tel:+77776663766">+7 777 666 3766</a>
+    <div class="actions"><a class="btn call" href="tel:+77776663766"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Позвонить</a><a class="btn wa" href="https://wa.me/77776663766?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Autodoctor%20BBS" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>WhatsApp</a></div>
+  </div>
+</section>
+
+<footer class="band foot">
+  <div class="wrap">
+    <p>Это демо-концепт сайта, собранный по открытым данным 2ГИС. Он не является официальным сайтом «Autodoctor BBS». Если вы владелец и хотите удалить страницу, напишите или позвоните, удалим по первой просьбе.</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Быстрая связь"><a class="btn call" href="tel:+77776663766"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Позвонить</a><a class="btn wa" href="https://wa.me/77776663766?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Autodoctor%20BBS" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>WhatsApp</a></nav>
+
+<script>window.HOURS=null;</script>
+<script>// Бейдж «Открыто до ...» по времени Алматы (UTC+5). Если график неизвестен, бейдж скрыт.
+{
+  const H = window.HOURS, el = document.getElementById('status');
+  const K = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
+  const m = t => { const [h, mm] = t.split(':').map(Number); return h * 60 + mm; };
+  const parse = v => { if (!v) return null; const [a, b] = v.split('-'); let s = m(a), e = m(b); if (e <= s) e += 1440; return [s, e]; };
+  if (H && el) {
+    const now = new Date(Date.now() + 5 * 3600e3);
+    const d = now.getUTCDay(), t = now.getUTCHours() * 60 + now.getUTCMinutes();
+    const fmt = x => { x %= 1440; return String(Math.floor(x / 60)).padStart(2, '0') + ':' + String(x % 60).padStart(2, '0'); };
+    const today = parse(H[K[d]]), yest = parse(H[K[(d + 6) % 7]]);
+    let text = '', open = false;
+    if (K.every(k => H[k] === '00:00-24:00')) { text = 'Открыто круглосуточно'; open = true; }
+    else if (yest && yest[1] > 1440 && t < yest[1] - 1440) { text = 'Открыто до ' + fmt(yest[1]); open = true; }
+    else if (today && t >= today[0] && t < today[1]) { text = 'Открыто до ' + fmt(today[1]); open = true; }
+    else if (today && t < today[0]) text = 'Закрыто, откроется в ' + fmt(today[0]);
+    else {
+      for (let i = 1; i <= 7; i++) { const n = parse(H[K[(d + i) % 7]]); if (n) { text = 'Закрыто, откроется ' + (i === 1 ? 'завтра' : '') + ' в ' + fmt(n[0]); break; } }
+    }
+    if (text) { el.textContent = text.replace('  ', ' '); el.classList.toggle('open', open); el.hidden = false; }
+  }
+}
+</script>
+</body>
+</html>
