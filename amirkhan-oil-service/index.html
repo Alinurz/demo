@@ -164,6 +164,7 @@ svg{display:block}
 @media (max-width:760px){.links{display:none}.top-phone{margin-left:auto;font-size:15px}.svc-card{grid-template-columns:40px minmax(0,1fr)}.svc-card em{grid-column:2;justify-self:start}.ico{width:40px;height:40px}}
 .status{display:flex;width:fit-content}
 @media (max-width:760px){.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:14px}.stat b{font-size:24px;white-space:normal}}
+.transit li.stop::before{content:"";background:var(--brand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z'/%3E%3C/svg%3E") center/14px no-repeat}
 </style>
 </head>
 <body>
@@ -186,7 +187,7 @@ svg{display:block}
       <p class="status" id="status" hidden></p>
       <a class="bigphone" href="tel:+77072849408">+7 707 284 9408</a>
       <div class="actions"><a class="btn call" href="tel:+77072849408"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Позвонить</a><a class="btn wa" href="https://wa.me/77072849408?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Amirkhan%20oil%20service" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>WhatsApp</a><a class="btn route" href="https://2gis.kz/almaty/directions/points/%7C76.87475%2C43.227984%3B70000001047298488" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Маршрут</a></div>
-      <ul class="facts"><li>Ежедневно 09:00–22:00</li><li>Оплата: карта, наличные, QR</li></ul>
+      <ul class="facts"><li>Ежедневно 09:00–22:00</li><li>Оплата: карта, наличные, перевод с карты</li></ul>
     </div>
     <div class="hero-pic"><svg class="pic" viewBox="0 0 440 260" role="img" aria-label="Иллюстрация">
   <ellipse cx="200" cy="238" rx="190" ry="14" fill="#000" opacity=".18"/>
@@ -245,7 +246,7 @@ svg{display:block}
       
       <h3>Часы работы</h3><table class="hours"><tr><th>Ежедневно</th><td>09:00–22:00</td></tr></table>
       
-      <h3>Как добраться</h3><ul class="transit"><li><b>м. Москва</b> 800 м, 9 мин пешком</li><li><b>м. Сайран</b> 1,5 км, 16 мин пешком</li></ul>
+      <h3>Как добраться</h3><ul class="transit"><li class="metro"><b>м. Москва</b> 800 м, 9 мин пешком</li><li class="metro"><b>м. Сайран</b> 1,5 км, 16 мин пешком</li></ul>
       <h3>Оплата</h3><ul class="chips"><li>Карта</li><li>Наличные</li><li>Перевод с карты</li><li>Оплата по QR</li></ul>
       <div class="actions"><a class="btn route" href="https://2gis.kz/almaty/directions/points/%7C76.87475%2C43.227984%3B70000001047298488" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Маршрут</a><a class="btn ghost" href="https://instagram.com/amirkhan.oilservice" rel="noopener">Instagram</a><a class="btn ghost" href="https://www.tiktok.com/@amirkhan.oilservice" rel="noopener">TikTok</a></div>
     </div>
